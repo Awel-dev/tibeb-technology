@@ -10,35 +10,42 @@ export const services: Service[] = [
     id: 'custom-software',
     title: 'Custom Software Development',
     description:
-      'Business-focused systems designed around specific workflows and operational needs.',
+      'End-to-end backend and platform engineering built around your exact business workflows and security standards.',
     iconName: 'Code2',
   },
   {
     id: 'mobile-apps',
-    title: 'Mobile Application Development',
+    title: 'Mobile App Development',
     description:
-      'Mobile experiences that help customers, employees and business owners interact with services.',
+      'Responsive iOS and Android applications engineered for low-bandwidth reliability, local payments, and daily scale.',
     iconName: 'Smartphone',
+  },
+  {
+    id: 'web-development',
+    title: 'Web Application Development',
+    description:
+      'Fast, accessible web portals and customer-facing platforms with clean interfaces and modern cloud architecture.',
+    iconName: 'Globe',
   },
   {
     id: 'business-systems',
     title: 'Business Management Systems',
     description:
-      'Tools that help organize day-to-day activities, information and business processes.',
+      'Integrated ERP, inventory, HR, and financial reporting systems that unify operations across branches.',
     iconName: 'LayoutDashboard',
   },
   {
-    id: 'web-development',
-    title: 'Web Development',
+    id: 'automation',
+    title: 'Business Process Automation',
     description:
-      'Websites and browser-based applications for business communication and operations.',
-    iconName: 'Globe',
+      'Replace manual spreadsheets and paper approvals with automated, auditable digital workflows.',
+    iconName: 'GitMerge',
   },
   {
-    id: 'automation',
-    title: 'Automation & Digital Solutions',
+    id: 'consulting',
+    title: 'Technology Consulting',
     description:
-      'Practical digital workflows that can reduce repetitive manual work and improve consistency.',
-    iconName: 'Zap',
+      'Pragmatic architecture reviews, cloud migration roadmaps, and technical advisory for growing teams.',
+    iconName: 'MessageSquare',
   },
 ];
