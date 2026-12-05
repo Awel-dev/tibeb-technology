@@ -9,9 +9,9 @@ import { Contact } from './components/sections/Contact';
 
 function App() {
   return (
-    <div className="min-h-screen bg-bg-page font-sans text-text-primary">
+    <div className="min-h-screen flex flex-col bg-bg-page">
       <Header />
-      <main>
+      <main className="flex-1">
         <Hero />
         <About />
         <Services />

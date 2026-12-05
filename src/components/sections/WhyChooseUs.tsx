@@ -3,7 +3,7 @@ import { SectionHeading } from '../common/SectionHeading';
 
 export function WhyChooseUs() {
   return (
-    <section id="why-choose-us" className="bg-bg-alt py-section">
+    <section id="why-us" className="bg-bg-alt py-section">
       <Container>
         <SectionHeading
           title="Why Choose Tibeb Technology"

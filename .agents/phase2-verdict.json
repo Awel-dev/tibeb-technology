@@ -1,0 +1,17 @@
+{
+  "verdict": "CHANGES_REQUESTED",
+  "findings": [
+    {
+      "id": "F-01",
+      "severity": "blocker",
+      "title": "SectionHeading title is invisible on the Contact section dark background",
+      "files": [
+        "src/components/common/SectionHeading.tsx:18",
+        "src/components/sections/Contact.tsx:7-8"
+      ],
+      "description": "SectionHeading unconditionally applies text-primary-navy (#082553) to its h2. Contact.tsx wraps it in bg-bg-dark, which also resolves to #082553. The heading text and background are the same color — zero contrast. No className override is passed. The component has no dark-theme prop. This makes the component unusable on dark sections without a fix, violating the reusability requirement and leaving Phase 3 with a defective API.",
+      "correction": "Add a theme prop (e.g. theme?: 'light' | 'dark') to SectionHeading. Apply text-text-on-dark to the h2 and subtitle when theme === 'dark'. Update Contact.tsx to pass theme=\"dark\"."
+    }
+  ],
+  "reviewDoc": "c:\\Users\\hp\\Desktop\\projects\\TIbeb\\tibeb-technology\\.agents\\phase2-review.md"
+}
