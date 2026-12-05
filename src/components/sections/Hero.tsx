@@ -80,7 +80,7 @@ export function Hero() {
           </div>
 
           {/* ── Right column visual ── */}
-          <div className="lg:col-span-5 relative flex justify-center lg:justify-end" aria-hidden="true">
+          <div className="lg:col-span-5 relative flex justify-center lg:justify-end">
             {/* TODO: Replace with final hero illustration */}
             {/* Outer glow / accent ring */}
             <div
