@@ -44,7 +44,7 @@ export function Header() {
       }`}
     >
       <Container>
-        <div className="h-20 flex items-center justify-between gap-4">
+        <div className="h-16 sm:h-20 flex items-center justify-between gap-4">
           {/* Logo */}
           <a href="#home" aria-label="Tibeb Technology — Home" className="shrink-0">
             <Logo variant="dark" />
@@ -100,7 +100,7 @@ export function Header() {
                   <li key={link.href}>
                     <a
                       href={link.href}
-                      className="block py-3 text-base font-medium text-primary-navy hover:text-accent-orange transition-colors duration-200"
+                      className="flex items-center min-h-[44px] py-2.5 text-base font-medium text-primary-navy hover:text-accent-orange transition-colors duration-200"
                       onClick={handleNavClick}
                     >
                       {link.label}

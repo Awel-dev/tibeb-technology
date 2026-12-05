@@ -65,7 +65,7 @@ export function Approach() {
               How We Work
             </span>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-bold text-white leading-tight mb-4">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white leading-tight mb-4">
             Our Approach to
             <br />
             <span className="text-accent-orange">Building Software</span>
@@ -108,7 +108,7 @@ export function Approach() {
                   </div>
 
                   {/* Content card */}
-                  <div className="bg-white/5 border border-white/10 rounded-2xl p-6 lg:p-8 hover:bg-white/8 hover:border-accent-orange/30 transition-all duration-300">
+                  <div className="bg-white/5 border border-white/10 rounded-2xl p-5 sm:p-6 lg:p-8 hover:bg-white/8 hover:border-accent-orange/30 transition-all duration-300">
                     <div className="flex items-start justify-between gap-4 mb-3">
                       <h3 className="text-lg font-bold text-white leading-snug">
                         {step.title}

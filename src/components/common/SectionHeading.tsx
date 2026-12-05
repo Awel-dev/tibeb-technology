@@ -19,11 +19,11 @@ export function SectionHeading({
 
   return (
     <div className={`${alignClass} ${className}`}>
-      <h2 className={`font-display text-3xl sm:text-4xl font-bold ${titleColor} leading-tight`}>
+      <h2 className={`font-display text-2xl sm:text-3xl lg:text-4xl font-bold ${titleColor} leading-tight`}>
         {title}
       </h2>
       {subtitle && (
-        <p className={`mt-4 text-lg ${subtitleColor} leading-relaxed max-w-2xl`}>
+        <p className={`mt-4 text-sm sm:text-base ${subtitleColor} leading-relaxed max-w-2xl ${align === 'center' ? 'mx-auto' : ''}`}>
           {subtitle}
         </p>
       )}

@@ -44,7 +44,7 @@ export function About() {
             </div>
 
             {/* Heading */}
-            <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-bold text-primary-navy leading-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-primary-navy leading-tight">
               Building a Smarter, More
               <br />
               Connected Ethiopia
@@ -65,7 +65,7 @@ export function About() {
               {VALUES_PREVIEW.map(({ label, icon: Icon, highlight }) => (
                 <div key={label} className="flex flex-col items-center gap-1.5">
                   <div
-                    className={`w-11 h-11 rounded-full flex items-center justify-center ${
+                    className={`w-10 h-10 sm:w-11 sm:h-11 rounded-full flex items-center justify-center ${
                       highlight
                         ? 'bg-accent-orange text-white'
                         : 'bg-primary-navy text-white'

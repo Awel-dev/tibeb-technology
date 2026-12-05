@@ -40,29 +40,29 @@ const features: Feature[] = [
 
 export function WhyChooseUs() {
   return (
-    <section id="why-us" className="bg-bg-page py-section overflow-hidden">
+    <section id="why-us" className="bg-bg-page py-16 lg:py-24 overflow-hidden">
       <Container>
         <SectionHeading title="Why Choose Tibeb Technology" />
 
-        <p className="mt-4 text-base text-text-muted leading-relaxed max-w-2xl">
+        <p className="mt-4 text-sm sm:text-base text-text-muted leading-relaxed max-w-2xl">
           We focus on building software that actually works for your business — practical,
           maintainable, and built with care.
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 mt-10">
           {features.map((feature) => {
             const IconComponent = feature.icon;
             return (
-              <div key={feature.id} className="bg-bg-alt rounded-lg p-6 flex gap-4 items-start">
+              <div key={feature.id} className="bg-bg-alt rounded-lg p-5 sm:p-6 flex gap-4 items-start h-full">
                 <div
-                  className="flex-shrink-0 w-12 h-12 bg-accent-orange/10 rounded-full flex items-center justify-center"
+                  className="flex-shrink-0 w-10 h-10 sm:w-12 sm:h-12 bg-accent-orange/10 rounded-full flex items-center justify-center"
                   aria-hidden="true"
                 >
-                  <IconComponent className="w-6 h-6 text-accent-orange" />
+                  <IconComponent className="w-5 h-5 sm:w-6 sm:h-6 text-accent-orange" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-semibold text-primary-navy mb-1">{feature.title}</h3>
-                  <p className="text-text-muted">{feature.description}</p>
+                  <h3 className="text-base sm:text-lg font-semibold text-primary-navy mb-1">{feature.title}</h3>
+                  <p className="text-sm sm:text-base text-text-muted">{feature.description}</p>
                 </div>
               </div>
             );

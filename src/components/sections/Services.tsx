@@ -25,7 +25,7 @@ export function Services() {
               Our Services
             </span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-bold text-primary-navy leading-tight mb-4">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-primary-navy leading-tight mb-4">
             Innovative Solutions
             <br />
             for a Digital Ethiopia
@@ -40,7 +40,7 @@ export function Services() {
         </div>
 
         {/* Services grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
           {services.map((service, index) => {
             const IconComponent = iconMap[service.iconName];
             // First row cards get the orange top border treatment to match the design
@@ -48,18 +48,18 @@ export function Services() {
             return (
               <div
                 key={service.id}
-                className={`bg-white rounded-xl border flex flex-col p-6 transition-all duration-200 hover:shadow-md hover:border-accent-orange group ${
-                  isTopRow ? 'border-t-2 border-t-accent-orange border-x border-b border-gray-200' : 'border border-gray-200'
+                className={`bg-white rounded-xl flex flex-col h-full p-5 sm:p-6 transition-all duration-200 hover:shadow-md hover:border-accent-orange group ${
+                  isTopRow ? 'border border-gray-200 border-t-[3px] border-t-accent-orange' : 'border border-gray-200'
                 }`}
               >
                 {/* Icon + title row */}
-                <div className="flex items-center gap-4 mb-4">
-                  <div className="w-10 h-10 rounded-lg bg-primary-navy flex items-center justify-center shrink-0 group-hover:bg-accent-orange transition-colors duration-200">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-lg bg-primary-navy flex items-center justify-center shrink-0 group-hover:bg-accent-orange transition-colors duration-200">
                     {IconComponent && (
                       <IconComponent size={18} className="text-white" aria-hidden="true" />
                     )}
                   </div>
-                  <h3 className="text-base font-semibold text-primary-navy leading-snug">
+                  <h3 className="text-base sm:text-lg font-semibold text-primary-navy leading-snug">
                     {service.title}
                   </h3>
                 </div>

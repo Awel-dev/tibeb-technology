@@ -17,10 +17,10 @@ export function Contact() {
 
           {/* Left column — Contact Information */}
           <div className="lg:col-span-2">
-            <h2 className="text-2xl font-bold text-text-primary mb-4">
+            <h2 className="text-2xl sm:text-3xl font-bold text-text-primary mb-4">
               Get in Touch
             </h2>
-            <p className="text-text-muted leading-relaxed mb-8">
+            <p className="text-sm sm:text-base text-text-muted leading-relaxed mb-8">
               We&apos;d love to hear about your project. Reach out through any of the channels below
               or use the form.
             </p>
@@ -219,7 +219,7 @@ export function Contact() {
               <div>
                 <button
                   type="submit"
-                  className="w-full lg:w-auto bg-btn-primary-bg text-btn-primary-text px-8 py-3 rounded-lg font-semibold hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-accent-orange focus:ring-offset-2 transition-opacity"
+                  className="w-full sm:w-auto bg-btn-primary-bg text-btn-primary-text px-8 py-3 rounded-lg font-semibold hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-accent-orange focus:ring-offset-2 transition-opacity"
                 >
                   Send Message
                 </button>
