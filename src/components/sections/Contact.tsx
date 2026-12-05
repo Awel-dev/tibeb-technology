@@ -17,7 +17,7 @@ export function Contact() {
 
           {/* Left column — Contact Information */}
           <div className="lg:col-span-2">
-            <h2 className="text-2xl sm:text-3xl font-bold text-text-primary mb-4">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-text-primary mb-4">
               Get in Touch
             </h2>
             <p className="text-sm sm:text-base text-text-muted leading-relaxed mb-8">
