@@ -2,6 +2,7 @@ interface SectionHeadingProps {
   title: string;
   subtitle?: string;
   align?: 'left' | 'center';
+  theme?: 'light' | 'dark';
   className?: string;
 }
 
@@ -9,17 +10,20 @@ export function SectionHeading({
   title,
   subtitle,
   align = 'left',
+  theme = 'light',
   className = '',
 }: SectionHeadingProps) {
   const alignClass = align === 'center' ? 'text-center' : 'text-left';
+  const titleColor = theme === 'dark' ? 'text-text-on-dark' : 'text-primary-navy';
+  const subtitleColor = theme === 'dark' ? 'text-text-on-dark/80' : 'text-text-muted';
 
   return (
     <div className={`${alignClass} ${className}`}>
-      <h2 className="font-display text-3xl sm:text-4xl font-bold text-primary-navy leading-tight">
+      <h2 className={`font-display text-3xl sm:text-4xl font-bold ${titleColor} leading-tight`}>
         {title}
       </h2>
       {subtitle && (
-        <p className="mt-4 text-lg text-text-muted leading-relaxed max-w-2xl">
+        <p className={`mt-4 text-lg ${subtitleColor} leading-relaxed max-w-2xl`}>
           {subtitle}
         </p>
       )}
