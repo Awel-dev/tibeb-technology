@@ -6,6 +6,7 @@ import { Services } from './components/sections/Services';
 import { CoreValues } from './components/sections/CoreValues';
 import { Approach } from './components/sections/Approach';
 import { WhyChooseUs } from './components/sections/WhyChooseUs';
+import ContactCTA from './components/sections/ContactCTA';
 import { Contact } from './components/sections/Contact';
 
 function App() {
@@ -19,6 +20,7 @@ function App() {
         <CoreValues />
         <WhyChooseUs />
         <Approach />
+        <ContactCTA />
         <Contact />
       </main>
       <Footer />
