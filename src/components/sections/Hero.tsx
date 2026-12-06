@@ -87,7 +87,7 @@ export function Hero() {
               {/* Photo */}
               <img
                 src={heroImg}
-                alt="Modern software workspace overlooking the Addis Ababa skyline"
+                alt="Modern software workspace overlooking the Hawassa skyline"
                 className="w-full h-56 sm:h-72 lg:h-[380px] object-cover object-center"
               />
 
@@ -102,7 +102,7 @@ export function Hero() {
                     </svg>
                   </div>
                   <div className="min-w-0">
-                    <p className="text-sm font-semibold text-white truncate">Built in Addis Ababa</p>
+                    <p className="text-sm font-semibold text-white truncate">Built in Hawassa</p>
                     <p className="text-xs text-white/50 truncate">Enterprise &amp; mobile systems across East Africa</p>
                   </div>
                 </div>

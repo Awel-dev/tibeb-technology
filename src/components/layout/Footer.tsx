@@ -117,7 +117,7 @@ export function Footer() {
             <ul className="flex flex-col gap-3 list-none m-0 p-0">
               <li className="flex items-start gap-3">
                 <MapPin size={15} className="text-accent-orange mt-0.5 shrink-0" aria-hidden="true" />
-                <span className="text-sm text-text-on-dark/70">Addis Ababa, Ethiopia</span>
+                <span className="text-sm text-text-on-dark/70">Hawassa, Ethiopia</span>
               </li>
               <li className="flex items-start gap-3">
                 <Mail size={15} className="text-accent-orange mt-0.5 shrink-0" aria-hidden="true" />

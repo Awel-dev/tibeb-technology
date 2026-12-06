@@ -28,7 +28,7 @@ export function About() {
             {/* Location badge */}
             <div className="absolute top-4 left-4 inline-flex items-center gap-2 bg-primary-navy text-white text-xs font-semibold px-3 py-1.5 rounded-full shadow">
               <span className="w-2 h-2 rounded-full bg-accent-orange shrink-0" aria-hidden="true" />
-              Addis Ababa, Ethiopia
+              Hawassa, Ethiopia
             </div>
           </div>
 

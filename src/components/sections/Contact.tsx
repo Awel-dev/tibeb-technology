@@ -83,7 +83,7 @@ export function Contact() {
                 <div>
                   <p className="text-sm font-semibold text-text-primary mb-0.5">Address</p>
                   {/* TODO: Confirm full address from official company documents — currently a site placeholder */}
-                  <span className="text-text-muted">Addis Ababa, Ethiopia</span>
+                  <span className="text-text-muted">Hawassa, Ethiopia</span>
                 </div>
               </li>
             </ul>
