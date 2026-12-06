@@ -122,19 +122,19 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <Mail size={15} className="text-accent-orange mt-0.5 shrink-0" aria-hidden="true" />
                 <a
-                  href="mailto:info@tibebtech.com"
+                  href="mailto:tibeb.contact@gmail.com"
                   className="text-sm text-text-on-dark/70 hover:text-accent-orange transition-colors duration-200 break-all"
                 >
-                  info@tibebtech.com
+                  tibeb.contact@gmail.com
                 </a>
               </li>
               <li className="flex items-start gap-3">
                 <Phone size={15} className="text-accent-orange mt-0.5 shrink-0" aria-hidden="true" />
                 <a
-                  href="tel:+251912345678"
+                  href="tel:+251994579921"
                   className="text-sm text-text-on-dark/70 hover:text-accent-orange transition-colors duration-200 tabular-nums"
                 >
-                  +251 912 345 678
+                  +251 994 579 921
                 </a>
               </li>
             </ul>

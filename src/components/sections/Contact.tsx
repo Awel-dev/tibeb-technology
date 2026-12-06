@@ -34,12 +34,11 @@ export function Contact() {
                 />
                 <div>
                   <p className="text-sm font-semibold text-text-primary mb-0.5">Phone</p>
-                  {/* TODO: Confirm phone number from official company documents — currently a site placeholder */}
                   <a
-                    href="tel:+251912345678"
+                    href="tel:+251994579921"
                     className="text-text-muted hover:text-accent-orange transition-colors tabular-nums"
                   >
-                    +251 912 345 678
+                    +251 994 579 921
                   </a>
                 </div>
               </li>
@@ -54,10 +53,10 @@ export function Contact() {
                   <p className="text-sm font-semibold text-text-primary mb-0.5">Email</p>
                   {/* TODO: Confirm email address from official company documents — currently a site placeholder */}
                   <a
-                    href="mailto:info@tibebtech.com"
+                    href="mailto:tibeb.contact@gmail.com"
                     className="text-text-muted hover:text-accent-orange transition-colors"
                   >
-                    info@tibebtech.com
+                    tibeb.contact@gmail.com
                   </a>
                 </div>
               </li>
